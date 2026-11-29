@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T21:32:05.321Z",
+  "generatedAt": "2026-11-29T02:48:01.571Z",
   "network": {
     "name": "BNB Chain mainnet",
     "chainId": 56
@@ -18,7 +18,7 @@
     "note": "Research uses an address allowlist, official PancakeSwap pool data, MasterChef V3 onchain emissions, and active Syrup Pool configuration. Execution remains separately constrained by the owner mandate."
   },
   "liquidity": {
-    "observedAt": "2026-11-28T21:32:05.321Z",
+    "observedAt": "2026-11-29T02:48:01.571Z",
     "opportunities": [
       {
         "id": "0x172fcd41e0913e95784454622d1c3724f546f849",
@@ -27,9 +27,9 @@
         "token0Address": "0x55d398326f99059ff775485246999027b3197955",
         "token1Address": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
         "feeTierBps": 1,
-        "tvlUsd": 8449838,
-        "volumeUsd24h": 39713129,
-        "feeAprBps": 1149,
+        "tvlUsd": 8482157,
+        "volumeUsd24h": 38622140,
+        "feeAprBps": 1114,
         "link": "https://pancakeswap.finance/add/0x55d398326f99059ff775485246999027b3197955/0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c/100?chain=bsc&persistChain=1"
       },
       {
@@ -39,9 +39,9 @@
         "token0Address": "0x55d398326f99059ff775485246999027b3197955",
         "token1Address": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
         "feeTierBps": 5,
-        "tvlUsd": 17360229,
-        "volumeUsd24h": 9507952,
-        "feeAprBps": 659,
+        "tvlUsd": 17397696,
+        "volumeUsd24h": 9192755,
+        "feeAprBps": 636,
         "link": "https://pancakeswap.finance/add/0x55d398326f99059ff775485246999027b3197955/0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c/500?chain=bsc&persistChain=1"
       },
       {
@@ -51,9 +51,9 @@
         "token0Address": "0x55d398326f99059ff775485246999027b3197955",
         "token1Address": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
         "feeTierBps": 5,
-        "tvlUsd": 9956006,
-        "volumeUsd24h": 4845373,
-        "feeAprBps": 586,
+        "tvlUsd": 9968641,
+        "volumeUsd24h": 4862066,
+        "feeAprBps": 587,
         "link": "https://pancakeswap.finance/add/0x55d398326f99059ff775485246999027b3197955/0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c/500?chain=bsc&persistChain=1"
       },
       {
@@ -63,9 +63,9 @@
         "token0Address": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
         "token1Address": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
         "feeTierBps": 5,
-        "tvlUsd": 21015148,
-        "volumeUsd24h": 6649879,
-        "feeAprBps": 381,
+        "tvlUsd": 21052285,
+        "volumeUsd24h": 6751429,
+        "feeAprBps": 386,
         "link": "https://pancakeswap.finance/add/0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c/0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c/500?chain=bsc&persistChain=1"
       },
       {
@@ -75,9 +75,9 @@
         "token0Address": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
         "token1Address": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
         "feeTierBps": 1,
-        "tvlUsd": 5437523,
-        "volumeUsd24h": 12108522,
-        "feeAprBps": 545,
+        "tvlUsd": 5455871,
+        "volumeUsd24h": 11904280,
+        "feeAprBps": 534,
         "link": "https://pancakeswap.finance/add/0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c/0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c/100?chain=bsc&persistChain=1"
       },
       {
@@ -87,8 +87,8 @@
         "token0Address": "0x55d398326f99059ff775485246999027b3197955",
         "token1Address": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
         "feeTierBps": 1,
-        "tvlUsd": 31896826,
-        "volumeUsd24h": 2930590,
+        "tvlUsd": 31899193,
+        "volumeUsd24h": 2893820,
         "feeAprBps": 22,
         "link": "https://pancakeswap.finance/add/0x55d398326f99059ff775485246999027b3197955/0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d/100?chain=bsc&persistChain=1"
       },
@@ -99,9 +99,9 @@
         "token0Address": "0x55d398326f99059ff775485246999027b3197955",
         "token1Address": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
         "feeTierBps": 5,
-        "tvlUsd": 35484923,
-        "volumeUsd24h": 1535253,
-        "feeAprBps": 52,
+        "tvlUsd": 35469909,
+        "volumeUsd24h": 1412488,
+        "feeAprBps": 48,
         "link": "https://pancakeswap.finance/add/0x55d398326f99059ff775485246999027b3197955/0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d/500?chain=bsc&persistChain=1"
       },
       {
@@ -111,9 +111,9 @@
         "token0Address": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
         "token1Address": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
         "feeTierBps": 1,
-        "tvlUsd": 736707,
-        "volumeUsd24h": 4262238,
-        "feeAprBps": 1414,
+        "tvlUsd": 737701,
+        "volumeUsd24h": 4126802,
+        "feeAprBps": 1368,
         "link": "https://pancakeswap.finance/add/0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d/0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c/100?chain=bsc&persistChain=1"
       },
       {
@@ -123,9 +123,9 @@
         "token0Address": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
         "token1Address": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
         "feeTierBps": 5,
-        "tvlUsd": 743348,
-        "volumeUsd24h": 744726,
-        "feeAprBps": 1207,
+        "tvlUsd": 745388,
+        "volumeUsd24h": 764830,
+        "feeAprBps": 1236,
         "link": "https://pancakeswap.finance/add/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82/0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c/500?chain=bsc&persistChain=1"
       },
       {
@@ -135,9 +135,9 @@
         "token0Address": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
         "token1Address": "0x55d398326f99059ff775485246999027b3197955",
         "feeTierBps": 1,
-        "tvlUsd": 1259852,
-        "volumeUsd24h": 2716971,
-        "feeAprBps": 527,
+        "tvlUsd": 1262472,
+        "volumeUsd24h": 2630375,
+        "feeAprBps": 510,
         "link": "https://pancakeswap.finance/add/0x2170ed0880ac9a755fd29b2688956bd959f933f8/0x55d398326f99059ff775485246999027b3197955/100?chain=bsc&persistChain=1"
       },
       {
@@ -147,9 +147,9 @@
         "token0Address": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
         "token1Address": "0x55d398326f99059ff775485246999027b3197955",
         "feeTierBps": 5,
-        "tvlUsd": 3295373,
-        "volumeUsd24h": 436742,
-        "feeAprBps": 160,
+        "tvlUsd": 3295139,
+        "volumeUsd24h": 441491,
+        "feeAprBps": 161,
         "link": "https://pancakeswap.finance/add/0x2170ed0880ac9a755fd29b2688956bd959f933f8/0x55d398326f99059ff775485246999027b3197955/500?chain=bsc&persistChain=1"
       },
       {
@@ -159,15 +159,15 @@
         "token0Address": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
         "token1Address": "0x55d398326f99059ff775485246999027b3197955",
         "feeTierBps": 25,
-        "tvlUsd": 4615541,
-        "volumeUsd24h": 117243,
-        "feeAprBps": 157,
+        "tvlUsd": 4660698,
+        "volumeUsd24h": 111039,
+        "feeAprBps": 148,
         "link": "https://pancakeswap.finance/add/0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82/0x55d398326f99059ff775485246999027b3197955/2500?chain=bsc&persistChain=1"
       }
     ]
   },
   "farms": {
-    "observedAt": "2026-11-28T21:32:05.321Z",
+    "observedAt": "2026-11-29T02:48:01.571Z",
     "opportunities": [
       {
         "id": "0x172fcd41e0913e95784454622d1c3724f546f849",
@@ -176,13 +176,13 @@
         "token0Address": "0x55d398326f99059ff775485246999027b3197955",
         "token1Address": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
         "feeTierBps": 1,
-        "tvlUsd": 8449838,
-        "volumeUsd24h": 39713129,
-        "feeAprBps": 1149,
+        "tvlUsd": 8482157,
+        "volumeUsd24h": 38622140,
+        "feeAprBps": 1114,
         "link": "https://pancakeswap.finance/liquidity/pools?chain=bsc&type=0",
         "pid": 137,
-        "rewardAprBps": 458,
-        "totalAprBps": 1607,
+        "rewardAprBps": 456,
+        "totalAprBps": 1570,
         "rewardToken": "CAKE"
       },
       {
@@ -192,13 +192,13 @@
         "token0Address": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
         "token1Address": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
         "feeTierBps": 1,
-        "tvlUsd": 736707,
-        "volumeUsd24h": 4262238,
-        "feeAprBps": 1414,
+        "tvlUsd": 737701,
+        "volumeUsd24h": 4126802,
+        "feeAprBps": 1368,
         "link": "https://pancakeswap.finance/liquidity/pools?chain=bsc&type=0",
         "pid": 149,
         "rewardAprBps": 112,
-        "totalAprBps": 1526,
+        "totalAprBps": 1480,
         "rewardToken": "CAKE"
       },
       {
@@ -208,12 +208,12 @@
         "token0Address": "0x55d398326f99059ff775485246999027b3197955",
         "token1Address": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
         "feeTierBps": 5,
-        "tvlUsd": 9956006,
-        "volumeUsd24h": 4845373,
-        "feeAprBps": 586,
+        "tvlUsd": 9968641,
+        "volumeUsd24h": 4862066,
+        "feeAprBps": 587,
         "link": "https://pancakeswap.finance/liquidity/pools?chain=bsc&type=0",
         "pid": 5,
-        "rewardAprBps": 278,
+        "rewardAprBps": 277,
         "totalAprBps": 864,
         "rewardToken": "CAKE"
       },
@@ -224,13 +224,13 @@
         "token0Address": "0x55d398326f99059ff775485246999027b3197955",
         "token1Address": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
         "feeTierBps": 5,
-        "tvlUsd": 17360229,
-        "volumeUsd24h": 9507952,
-        "feeAprBps": 659,
+        "tvlUsd": 17397696,
+        "volumeUsd24h": 9192755,
+        "feeAprBps": 636,
         "link": "https://pancakeswap.finance/liquidity/pools?chain=bsc&type=0",
         "pid": 7,
         "rewardAprBps": 111,
-        "totalAprBps": 770,
+        "totalAprBps": 747,
         "rewardToken": "CAKE"
       },
       {
@@ -240,13 +240,13 @@
         "token0Address": "0x55d398326f99059ff775485246999027b3197955",
         "token1Address": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
         "feeTierBps": 1,
-        "tvlUsd": 791837,
-        "volumeUsd24h": 1411512,
-        "feeAprBps": 436,
+        "tvlUsd": 793198,
+        "volumeUsd24h": 1346662,
+        "feeAprBps": 415,
         "link": "https://pancakeswap.finance/liquidity/pools?chain=bsc&type=0",
         "pid": 183,
         "rewardAprBps": 245,
-        "totalAprBps": 681,
+        "totalAprBps": 660,
         "rewardToken": "CAKE"
       },
       {
@@ -256,13 +256,13 @@
         "token0Address": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
         "token1Address": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
         "feeTierBps": 1,
-        "tvlUsd": 5437523,
-        "volumeUsd24h": 12108522,
-        "feeAprBps": 545,
+        "tvlUsd": 5455871,
+        "volumeUsd24h": 11904280,
+        "feeAprBps": 534,
         "link": "https://pancakeswap.finance/liquidity/pools?chain=bsc&type=0",
         "pid": 453,
         "rewardAprBps": 122,
-        "totalAprBps": 667,
+        "totalAprBps": 656,
         "rewardToken": "CAKE"
       },
       {
@@ -272,13 +272,13 @@
         "token0Address": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
         "token1Address": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
         "feeTierBps": 5,
-        "tvlUsd": 21015148,
-        "volumeUsd24h": 6649879,
-        "feeAprBps": 381,
+        "tvlUsd": 21052285,
+        "volumeUsd24h": 6751429,
+        "feeAprBps": 386,
         "link": "https://pancakeswap.finance/liquidity/pools?chain=bsc&type=0",
         "pid": 55,
-        "rewardAprBps": 158,
-        "totalAprBps": 539,
+        "rewardAprBps": 157,
+        "totalAprBps": 543,
         "rewardToken": "CAKE"
       },
       {
@@ -288,12 +288,12 @@
         "token0Address": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
         "token1Address": "0x55d398326f99059ff775485246999027b3197955",
         "feeTierBps": 5,
-        "tvlUsd": 3295373,
-        "volumeUsd24h": 436742,
-        "feeAprBps": 160,
+        "tvlUsd": 3295139,
+        "volumeUsd24h": 441491,
+        "feeAprBps": 161,
         "link": "https://pancakeswap.finance/liquidity/pools?chain=bsc&type=0",
         "pid": 97,
-        "rewardAprBps": 252,
+        "rewardAprBps": 251,
         "totalAprBps": 412,
         "rewardToken": "CAKE"
       },
@@ -304,13 +304,13 @@
         "token0Address": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
         "token1Address": "0x55d398326f99059ff775485246999027b3197955",
         "feeTierBps": 25,
-        "tvlUsd": 4615541,
-        "volumeUsd24h": 117243,
-        "feeAprBps": 157,
+        "tvlUsd": 4660698,
+        "volumeUsd24h": 111039,
+        "feeAprBps": 148,
         "link": "https://pancakeswap.finance/liquidity/pools?chain=bsc&type=0",
         "pid": 3,
         "rewardAprBps": 48,
-        "totalAprBps": 205,
+        "totalAprBps": 196,
         "rewardToken": "CAKE"
       },
       {
@@ -320,13 +320,13 @@
         "token0Address": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
         "token1Address": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
         "feeTierBps": 25,
-        "tvlUsd": 3385101,
-        "volumeUsd24h": 33889,
-        "feeAprBps": 62,
+        "tvlUsd": 3394076,
+        "volumeUsd24h": 42573,
+        "feeAprBps": 78,
         "link": "https://pancakeswap.finance/liquidity/pools?chain=bsc&type=0",
         "pid": 1,
         "rewardAprBps": 7,
-        "totalAprBps": 69,
+        "totalAprBps": 85,
         "rewardToken": "CAKE"
       },
       {
@@ -336,8 +336,8 @@
         "token0Address": "0x55d398326f99059ff775485246999027b3197955",
         "token1Address": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
         "feeTierBps": 1,
-        "tvlUsd": 31896826,
-        "volumeUsd24h": 2930590,
+        "tvlUsd": 31899193,
+        "volumeUsd24h": 2893820,
         "feeAprBps": 22,
         "link": "https://pancakeswap.finance/liquidity/pools?chain=bsc&type=0",
         "pid": 12,
@@ -348,7 +348,7 @@
     ]
   },
   "earn": {
-    "observedAt": "2026-11-28T21:32:05.321Z",
+    "observedAt": "2026-11-29T02:48:01.571Z",
     "opportunities": []
   },
   "sources": [
