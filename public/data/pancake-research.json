@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T00:44:29.626Z",
+  "generatedAt": "2026-12-17T06:52:21.212Z",
   "network": {
     "name": "BNB Chain mainnet",
     "chainId": 56
@@ -18,7 +18,7 @@
     "note": "Research uses an address allowlist, official PancakeSwap pool data, MasterChef V3 onchain emissions, and active Syrup Pool configuration. Execution remains separately constrained by the owner mandate."
   },
   "liquidity": {
-    "observedAt": "2026-12-17T00:44:29.626Z",
+    "observedAt": "2026-12-17T06:52:21.212Z",
     "opportunities": [
       {
         "id": "0x46cf1cf8c69595804ba91dfdd8d6b960c9b0a7c4",
@@ -167,7 +167,7 @@
     ]
   },
   "farms": {
-    "observedAt": "2026-12-17T00:44:29.626Z",
+    "observedAt": "2026-12-17T06:52:21.212Z",
     "opportunities": [
       {
         "id": "0x172fcd41e0913e95784454622d1c3724f546f849",
@@ -181,8 +181,8 @@
         "feeAprBps": 2091,
         "link": "https://pancakeswap.finance/liquidity/pools?chain=bsc&type=0",
         "pid": 137,
-        "rewardAprBps": 431,
-        "totalAprBps": 2522,
+        "rewardAprBps": 436,
+        "totalAprBps": 2527,
         "rewardToken": "CAKE"
       },
       {
@@ -197,8 +197,8 @@
         "feeAprBps": 1675,
         "link": "https://pancakeswap.finance/liquidity/pools?chain=bsc&type=0",
         "pid": 183,
-        "rewardAprBps": 279,
-        "totalAprBps": 1954,
+        "rewardAprBps": 282,
+        "totalAprBps": 1957,
         "rewardToken": "CAKE"
       },
       {
@@ -213,8 +213,8 @@
         "feeAprBps": 1641,
         "link": "https://pancakeswap.finance/liquidity/pools?chain=bsc&type=0",
         "pid": 453,
-        "rewardAprBps": 108,
-        "totalAprBps": 1749,
+        "rewardAprBps": 110,
+        "totalAprBps": 1751,
         "rewardToken": "CAKE"
       },
       {
@@ -229,8 +229,8 @@
         "feeAprBps": 1530,
         "link": "https://pancakeswap.finance/liquidity/pools?chain=bsc&type=0",
         "pid": 149,
-        "rewardAprBps": 133,
-        "totalAprBps": 1663,
+        "rewardAprBps": 134,
+        "totalAprBps": 1664,
         "rewardToken": "CAKE"
       },
       {
@@ -245,8 +245,8 @@
         "feeAprBps": 1139,
         "link": "https://pancakeswap.finance/liquidity/pools?chain=bsc&type=0",
         "pid": 7,
-        "rewardAprBps": 126,
-        "totalAprBps": 1265,
+        "rewardAprBps": 127,
+        "totalAprBps": 1266,
         "rewardToken": "CAKE"
       },
       {
@@ -261,8 +261,8 @@
         "feeAprBps": 908,
         "link": "https://pancakeswap.finance/liquidity/pools?chain=bsc&type=0",
         "pid": 55,
-        "rewardAprBps": 213,
-        "totalAprBps": 1121,
+        "rewardAprBps": 216,
+        "totalAprBps": 1124,
         "rewardToken": "CAKE"
       },
       {
@@ -277,8 +277,8 @@
         "feeAprBps": 355,
         "link": "https://pancakeswap.finance/liquidity/pools?chain=bsc&type=0",
         "pid": 5,
-        "rewardAprBps": 260,
-        "totalAprBps": 615,
+        "rewardAprBps": 263,
+        "totalAprBps": 618,
         "rewardToken": "CAKE"
       },
       {
@@ -293,8 +293,8 @@
         "feeAprBps": 233,
         "link": "https://pancakeswap.finance/liquidity/pools?chain=bsc&type=0",
         "pid": 97,
-        "rewardAprBps": 273,
-        "totalAprBps": 506,
+        "rewardAprBps": 276,
+        "totalAprBps": 509,
         "rewardToken": "CAKE"
       },
       {
@@ -309,8 +309,8 @@
         "feeAprBps": 369,
         "link": "https://pancakeswap.finance/liquidity/pools?chain=bsc&type=0",
         "pid": 3,
-        "rewardAprBps": 47,
-        "totalAprBps": 416,
+        "rewardAprBps": 48,
+        "totalAprBps": 417,
         "rewardToken": "CAKE"
       },
       {
@@ -348,7 +348,7 @@
     ]
   },
   "earn": {
-    "observedAt": "2026-12-17T00:44:29.626Z",
+    "observedAt": "2026-12-17T06:52:21.212Z",
     "opportunities": []
   },
   "sources": [
